@@ -1,60 +1,130 @@
+
 export const profile = {
   name: "Aghiles Fellag",
   shortName: "Aghiles",
   initials: "AF",
-  title: "Alternance IA / Data / Big Data / MLOps",
-  headline: "Étudiant en informatique, admis en Mastère IA & Big Data à l’ESGI dès septembre 2026.",
-  location: "Lille, France · mobile Paris / Île-de-France",
-  availability: "Alternance 12 à 24 mois · septembre 2026 · rythme 3 semaines entreprise / 1 semaine école",
+
+  title: "Stage Intelligence Artificielle & Data",
+
+  headline:
+    "Étudiant en L3 Informatique à l’Université de Lille à partir d’avril 2027.",
+
+  location: "Lille, France · Mobile Hauts-de-France / Paris",
+
+  availability:
+    "Stage conventionné de 3 à 5 mois · À partir d’avril 2027",
+
   email: "fellag.aghiles@gmail.com",
   phone: "+33 6 16 68 19 38",
+
   github: "https://github.com/fellag-aghiles",
   githubLabel: "github.com/fellag-aghiles",
+
   linkedin: "https://www.linkedin.com/in/aghiles-fellag",
   linkedinLabel: "linkedin.com/in/aghiles-fellag",
+
   website: "https://fellag-aghiles.github.io",
   websiteLabel: "fellag-aghiles.github.io",
-  roles: ["Data & IA", "Big Data", "MLOps", "Python"],
+
+  roles: [
+    "Machine Learning",
+    "Deep Learning",
+    "Data Science",
+    "Data Engineering",
+    "AI Engineering"
+  ],
+
   summary:
-    "Je construis des projets orientés données, IA et automatisation : dashboards Power BI, pipelines Python, assistants IA locaux, backends Flask et prototypes ML. Mon objectif est de rejoindre une équipe data/IA en alternance pour transformer des besoins métiers en solutions fiables, lisibles et utiles.",
+    "Étudiant en informatique intéressé par l'intelligence artificielle et la science des données. Je développe des projets autour du Machine Learning, du Deep Learning, de l'analyse de données et des technologies d'IA générative. Je souhaite mettre mes compétences en pratique au sein d'une équipe Data ou IA, participer à des projets concrets et approfondir mes connaissances dans un environnement technique stimulant.",
+
   about: [
-    "Je suis étudiant en informatique à Lille et admis en Mastère IA & Big Data à l’ESGI à partir de septembre 2026. Je recherche une alternance de 12 à 24 mois dans les domaines Data, IA, Big Data ou MLOps.",
-    "Mon profil combine développement logiciel, analyse de données et expérimentation IA : Python, SQL, Power BI, Pandas, Scikit-learn, PyTorch, Flask, Git/GitHub et Docker. J’aime comprendre un besoin métier, structurer les données, construire une solution simple et documenter clairement le résultat.",
-    "Je valorise les projets concrets : automatisation, tableaux de bord, modèles prédictifs, assistants IA, qualité des données et mise en production progressive. Je suis mobile entre Lille et Paris selon les besoins de l’entreprise."
+    "Étudiant en L3 Informatique à l’Université de Lille à partir d’avril 2027, je recherche un stage conventionné de 3 à 5 mois dans les domaines de l’intelligence artificielle, du Machine Learning, du Deep Learning ou de la Data Science.",
+
+    "Mon parcours m’a permis d’acquérir des bases en apprentissage automatique, en traitement de données et en développement informatique. J’ai travaillé avec Python, SQL, Pandas, NumPy, Scikit-learn, PyTorch et TensorFlow. J’ai notamment exploré différents algorithmes et architectures : régression, classification, Random Forest, CNN, LSTM, GRU et clustering.",
+
+    "Je m'intéresse autant à l'exploitation et à l'analyse des données qu'au développement de modèles d'intelligence artificielle. Je souhaite intégrer une équipe technique pour contribuer à des projets concrets, participer à des expérimentations, développer mes compétences et découvrir les pratiques professionnelles du domaine."
   ],
 };
 
 export const highlights = [
-  "Python · SQL · Power BI",
-  "IA générative · LLM local · Flask",
-  "Data quality · KPI · Dashboards",
-  "GitHub · Docker · Documentation",
+  "Python · SQL · Pandas · NumPy",
+  "Machine Learning · Deep Learning",
+  "PyTorch · TensorFlow · Scikit-learn",
+  "Data Science · LLM · AI Agents",
 ];
 
 export const skillsGroups = [
   {
-    title: "Data & BI",
-    items: ["Power BI", "SQL", "Excel", "KPI", "Dashboards", "Data quality"],
+    title: "Machine Learning",
+    items: [
+      "Scikit-learn",
+      "Supervised Learning",
+      "Classification",
+      "Regression",
+      "Random Forest",
+      "K-means",
+      "Model Evaluation"
+    ],
   },
   {
-    title: "Python & ML",
-    items: ["Python", "Pandas", "NumPy", "Scikit-learn", "PyTorch", "Matplotlib"],
+    title: "Deep Learning",
+    items: [
+      "PyTorch",
+      "TensorFlow",
+      "CNN",
+      "LSTM",
+      "GRU",
+      "Neural Networks"
+    ],
   },
   {
-    title: "IA & MLOps",
-    items: ["LLM", "Ollama", "DeepSeek", "RAG", "Docker", "GitHub"],
+    title: "Data Science & Analytics",
+    items: [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Data Preprocessing",
+      "Data Visualization",
+      "Power BI"
+    ],
   },
   {
-    title: "Backend & APIs",
-    items: ["Flask", "REST APIs", "PHP", "Node.js", "MySQL", "SQL Server"],
+    title: "IA générative & LLM",
+    items: [
+      "LLM",
+      "Ollama",
+      "RAG",
+      "Prompt Engineering",
+      "AI Agents",
+      "Function Calling"
+    ],
   },
   {
-    title: "Web & App",
-    items: ["React.js", "JavaScript", "HTML5", "CSS3", "Bootstrap", "Flutter"],
+    title: "Big Data & MLOps",
+    items: [
+      "Apache Spark",
+      "Hadoop",
+      "Kafka",
+      "Docker",
+      "Git",
+      "GitHub"
+    ],
   },
   {
-    title: "Environnements",
-    items: ["Linux", "Windows", "VS Code", "SSMS", "Unity", "Power Query / DAX"],
+    title: "Développement logiciel",
+    items: [
+      "Flask",
+      "REST APIs",
+      "PHP",
+      "Node.js",
+      "MySQL",
+      "SQL Server",
+      "React.js",
+      "JavaScript",
+      "Linux"
+    ],
   },
 ];
 
@@ -64,29 +134,29 @@ export const projects = [
     title: "Assistant IA local avec DeepSeek/Ollama",
     category: "IA générative",
     description:
-      "Chatbot local avec backend Flask, prompts structurés et réflexion sur des réponses utiles, contrôlées et adaptées aux besoins utilisateur.",
-    tech: "Python · Flask · Ollama · DeepSeek · Prompt engineering",
+      "Développement d'un assistant IA local avec un backend Flask et un modèle de langage exécuté via Ollama. Exploration des interactions avec les LLM, de la structuration des prompts et de l'intégration de fonctionnalités conversationnelles.",
+    tech: "Python · Flask · Ollama · DeepSeek · Prompt Engineering",
     github: "https://github.com/fellag-aghiles",
     live: "",
-    status: "Projet IA",
+    status: "AI Project",
   },
   {
     id: 1,
-    title: "Dashboard Power BI orienté KPI",
-    category: "BI / Data analyst",
+    title: "Prototypes ML : vision, classification et séries temporelles",
+    category: "Machine Learning & Deep Learning",
     description:
-      "Tableau de bord Power BI pour analyser des indicateurs, structurer les données, suivre les écarts, contrôler la qualité et améliorer la prise de décision.",
-    tech: "Power BI · SQL · Power Query · DAX · KPI",
+      "Expérimentations autour de différents algorithmes de Machine Learning et architectures neuronales. Préparation des données, entraînement des modèles, évaluation des performances et visualisation des résultats.",
+    tech: "Python · PyTorch · TensorFlow · Scikit-learn · CNN · LSTM",
     github: "https://github.com/fellag-aghiles",
     live: "",
-    status: "Dashboard",
+    status: "ML Projects",
   },
   {
     id: 2,
     title: "Bot de veille logement avec alertes Telegram",
-    category: "Automatisation",
+    category: "Automatisation & Python",
     description:
-      "Script d’automatisation basé sur Selenium/ChromeDriver qui surveille des annonces publiques et envoie une alerte Telegram lorsqu’une nouvelle disponibilité apparaît.",
+      "Développement d'un outil automatisé de surveillance d'annonces publiques. Collecte d'informations avec Selenium, détection de nouvelles disponibilités et envoi de notifications via Telegram.",
     tech: "Python · Selenium · Telegram Bot · Oracle Server",
     github: "https://github.com/fellag-aghiles",
     live: "",
@@ -94,36 +164,36 @@ export const projects = [
   },
   {
     id: 3,
-    title: "Fixy Solution — plateforme de services à domicile",
-    category: "Projet web / app",
+    title: "Dashboard Power BI orienté KPI",
+    category: "Data Science & Analytics",
     description:
-      "Concept d’application et site web reliant utilisateurs et professionnels vérifiés pour réserver une intervention, suivre son statut et payer de manière sécurisée.",
-    tech: "UI/UX · Web · App mobile · Service design · Documentation",
+      "Conception d'un tableau de bord interactif pour structurer et analyser des données, suivre des indicateurs de performance et faciliter l'interprétation des résultats.",
+    tech: "Power BI · SQL · Power Query · DAX · KPI",
     github: "https://github.com/fellag-aghiles",
     live: "",
-    status: "Product design",
+    status: "Data Project",
   },
   {
     id: 4,
-    title: "Prototypes ML : vision, classification et séries temporelles",
-    category: "Machine Learning",
+    title: "Fixy Solution — plateforme de services à domicile",
+    category: "Projet web / app",
     description:
-      "Expérimentations autour de modèles CNN/LSTM, préparation de données, entraînement, évaluation et visualisation des résultats pour mieux comprendre le cycle ML.",
-    tech: "PyTorch · Scikit-learn · CNN · LSTM · Matplotlib",
+      "Conception d'un projet de plateforme numérique mettant en relation utilisateurs et professionnels. Travail sur la logique fonctionnelle, l'expérience utilisateur et l'organisation des fonctionnalités.",
+    tech: "UI/UX · Web · App mobile · Service Design · Documentation",
     github: "https://github.com/fellag-aghiles",
     live: "",
-    status: "ML lab",
+    status: "Product Design",
   },
   {
     id: 5,
     title: "Backends et applications web",
-    category: "Software engineering",
+    category: "Software Engineering",
     description:
-      "Développement d’APIs, interfaces web et logique backend avec une attention sur la clarté du code, la persistance des données et l’intégration côté utilisateur.",
+      "Développement d'applications et de backends avec intégration d'APIs, gestion des données et conception de fonctionnalités côté serveur.",
     tech: "Flask · PHP · MySQL · React.js · REST APIs",
     github: "https://github.com/fellag-aghiles",
     live: "",
-    status: "Web dev",
+    status: "Development",
   },
 ];
 
@@ -133,7 +203,7 @@ export const smallProjects = [
     title: "Portfolio GitHub Pages",
     category: "Portfolio",
     description:
-      "Site personnel pour présenter mon profil, mes projets et mon objectif d’alternance IA/Data.",
+      "Portfolio personnel présentant mon parcours, mes compétences techniques et mes projets en intelligence artificielle et science des données.",
     tech: "React · Sass · GitHub Pages",
     github: "https://github.com/fellag-aghiles",
     live: "https://fellag-aghiles.github.io",
@@ -144,8 +214,8 @@ export const smallProjects = [
     title: "Jeux et prototypes Unity",
     category: "Créativité technique",
     description:
-      "Prototypes en C# et Unity qui renforcent ma logique de programmation, la structuration de scènes et le développement orienté projet.",
-    tech: "Unity · C# · Game logic",
+      "Prototypes développés avec C# et Unity, renforçant mes compétences en programmation, logique algorithmique et développement logiciel.",
+    tech: "Unity · C# · Game Logic",
     github: "https://github.com/fellag-aghiles",
     live: "",
     status: "Prototype",
