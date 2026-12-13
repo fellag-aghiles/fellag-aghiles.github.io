@@ -1,9 +1,7 @@
-
 export const profile = {
   name: "Aghiles Fellag",
   shortName: "Aghiles",
   initials: "AF",
-<<<<<<< Updated upstream
 
   title: "Stage Intelligence Artificielle & Data",
 
@@ -16,13 +14,6 @@ export const profile = {
     "Stage conventionné de 3 à 5 mois · À partir d’avril 2027",
 
   email: "fellag.aghiles@gmail.com",
-=======
-  title: "Alternance IA / Data / Big Data / MLOps",
-  headline: "Étudiant en informatique, admis en Mastère IA & Big Data à l’ESGI dès septembre 2026.",
-  location: "France",
-  availability: "Alternance 12 à 24 mois · septembre 2026 · rythme 3 semaines entreprise / 1 semaine école",
-  email: "aghiles.proj@gmail.com",
->>>>>>> Stashed changes
   phone: "+33 6 16 68 19 38",
 
   github: "https://github.com/fellag-aghiles",
@@ -39,7 +30,7 @@ export const profile = {
     "Deep Learning",
     "Data Science",
     "Data Engineering",
-    "AI Engineering"
+    "AI Engineering",
   ],
 
   summary:
@@ -50,7 +41,7 @@ export const profile = {
 
     "Mon parcours m’a permis d’acquérir des bases en apprentissage automatique, en traitement de données et en développement informatique. J’ai travaillé avec Python, SQL, Pandas, NumPy, Scikit-learn, PyTorch et TensorFlow. J’ai notamment exploré différents algorithmes et architectures : régression, classification, Random Forest, CNN, LSTM, GRU et clustering.",
 
-    "Je m'intéresse autant à l'exploitation et à l'analyse des données qu'au développement de modèles d'intelligence artificielle. Je souhaite intégrer une équipe technique pour contribuer à des projets concrets, participer à des expérimentations, développer mes compétences et découvrir les pratiques professionnelles du domaine."
+    "Je m'intéresse autant à l'exploitation et à l'analyse des données qu'au développement de modèles d'intelligence artificielle. Je souhaite intégrer une équipe technique pour contribuer à des projets concrets, participer à des expérimentations, développer mes compétences et découvrir les pratiques professionnelles du domaine.",
   ],
 };
 
@@ -71,7 +62,7 @@ export const skillsGroups = [
       "Regression",
       "Random Forest",
       "K-means",
-      "Model Evaluation"
+      "Model Evaluation",
     ],
   },
   {
@@ -82,7 +73,7 @@ export const skillsGroups = [
       "CNN",
       "LSTM",
       "GRU",
-      "Neural Networks"
+      "Neural Networks",
     ],
   },
   {
@@ -95,7 +86,7 @@ export const skillsGroups = [
       "Matplotlib",
       "Data Preprocessing",
       "Data Visualization",
-      "Power BI"
+      "Power BI",
     ],
   },
   {
@@ -106,7 +97,7 @@ export const skillsGroups = [
       "RAG",
       "Prompt Engineering",
       "AI Agents",
-      "Function Calling"
+      "Function Calling",
     ],
   },
   {
@@ -117,7 +108,7 @@ export const skillsGroups = [
       "Kafka",
       "Docker",
       "Git",
-      "GitHub"
+      "GitHub",
     ],
   },
   {
@@ -131,7 +122,7 @@ export const skillsGroups = [
       "SQL Server",
       "React.js",
       "JavaScript",
-      "Linux"
+      "Linux",
     ],
   },
 ];
