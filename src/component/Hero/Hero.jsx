@@ -64,7 +64,7 @@ const Hero = () => {
         <div className="card">
           <div className="square"></div>
           <div className="content">
-            open to <span>alternance IA/Data</span>
+            open to <span>Stage IA/Data</span>
           </div>
         </div>
         <div className="hero-tags">
