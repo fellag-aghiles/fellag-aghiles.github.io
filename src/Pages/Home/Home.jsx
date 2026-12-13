@@ -18,9 +18,9 @@ const Home = () => {
                 <Navbar />
                 <Hero />
                 <Quote />
-                <Projects title={"Projects"} view={true} typeProject={"big"}/>
                 <Skills />
                 <About />
+                <Projects title={"Projects"} view={true} typeProject={"big"}/>
                 <Contact />
             </div>
             <Footer />

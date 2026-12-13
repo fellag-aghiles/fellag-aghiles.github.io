@@ -3,6 +3,7 @@ export const profile = {
   name: "Aghiles Fellag",
   shortName: "Aghiles",
   initials: "AF",
+<<<<<<< Updated upstream
 
   title: "Stage Intelligence Artificielle & Data",
 
@@ -15,6 +16,13 @@ export const profile = {
     "Stage conventionné de 3 à 5 mois · À partir d’avril 2027",
 
   email: "fellag.aghiles@gmail.com",
+=======
+  title: "Alternance IA / Data / Big Data / MLOps",
+  headline: "Étudiant en informatique, admis en Mastère IA & Big Data à l’ESGI dès septembre 2026.",
+  location: "France",
+  availability: "Alternance 12 à 24 mois · septembre 2026 · rythme 3 semaines entreprise / 1 semaine école",
+  email: "aghiles.proj@gmail.com",
+>>>>>>> Stashed changes
   phone: "+33 6 16 68 19 38",
 
   github: "https://github.com/fellag-aghiles",
